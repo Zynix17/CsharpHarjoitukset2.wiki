@@ -1,0 +1,3 @@
+# C# on C-kielten perheeseen kuuluva ohjelmointikieli. Se on rakennettu alunperin Microsoftin ekosysteemiä ajatellen. Alkuperäisenä ajatuksena on ollut luoda perus C-kieltä joustavampi, mutta C++ kieltä yksinkertaisempi ohjelmointikieli kaupallishallinollisten sovellusten rakentamiseen. Nykyisin kielellä voi tehdä myös pelejä.
+
+Kielellä voi luoda konsolisovellusia (console application) ja graafisen käyttöliittymän omaavia ohjelmia. Windows-ekosysteemissä käytetään kahta eri työvälinettä Windows Forms perinteisiin toimistosovelluksiin Windows-alustalle ja Windows Presentation Foundation (WPF) 
