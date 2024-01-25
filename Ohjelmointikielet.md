@@ -1,0 +1,3 @@
+# Tulkit ja kääntäjät
+Ohjelmointikielet voidaan karkeasti jakaa kahteen pääryhmään: tulkkeja käyttäviin ja käännettäviin ohjelmointikieliin. Python ja JavaScript ovat tyyppiesimerkkejä tulkkia käyttävistä ohjelmointikielistä. Ohjelman ajamiseen (run) tarvitaan käyttöjärjestelmään asenettava tulkki (interpreter), joka muuttaa ohjelmakoodia rivi-riviltä konekieliseen muotoon. Esim. Pythonia varten tarvitaan erillinen Python-tulkki, jotta ohjelma toimii käyttäjän koneessa. JavaScript-tulkki taas tulee tietokoneeseen selaimen mukana. Peruskäyttäjän kannalta ongelmaksi saattaa muodostua tulkin asennus. Esimerkiksi Python-kielessä on useita eri versioita, jotka eivät ole keskenään 100% yhteensopivia.
+
